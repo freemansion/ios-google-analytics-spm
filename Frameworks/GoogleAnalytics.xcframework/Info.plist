@@ -54,7 +54,7 @@
 	<key>XCFrameworkFormatVersion</key>
 	<string>1.0</string>
 	<key>MinimumOSVersion</key>
-	<string>14.0</string>
+	<string>15.0</string>
 	<key>CFBundleShortVersionString</key>
 	<string>1.0</string>
 </dict>
